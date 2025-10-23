@@ -1,0 +1,10 @@
+{
+	"Application": "/home/user/projects/Test_Camera/Application.app",
+	"Target": "Mobile Services",
+	"OtherApps": [
+		{
+			"Application": "/home/user/projects/Test_Camera/Application.app",
+			"Target": "Mobile Services"
+		}
+	]
+}

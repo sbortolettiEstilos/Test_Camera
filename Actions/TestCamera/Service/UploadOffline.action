@@ -1,0 +1,9 @@
+{
+    "Service": "/Test_Camera/Services/TestCamera.service",
+    "_Type": "Action.Type.OfflineOData.Upload",
+    "ActionResult": {
+        "_Name": "sync"
+    },
+    "OnSuccess": "/Test_Camera/Actions/TestCamera/Service/DownloadStartedMessage.action",
+    "OnFailure": "/Test_Camera/Actions/TestCamera/Service/SyncFailureMessage.action"
+}

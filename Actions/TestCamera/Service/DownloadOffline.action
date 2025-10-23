@@ -1,0 +1,10 @@
+{
+    "Service": "/Test_Camera/Services/TestCamera.service",
+    "DefiningRequests": [],
+    "_Type": "Action.Type.OfflineOData.Download",
+    "ActionResult": {
+        "_Name": "sync"
+    },
+    "OnFailure": "/Test_Camera/Actions/TestCamera/Service/SyncFailureMessage.action",
+    "OnSuccess": "/Test_Camera/Rules/TestCamera/ErrorArchive_CheckForSyncError.js"
+}

@@ -1,0 +1,8 @@
+{
+    "_Type": "Action.Type.ApplicationUpdate",
+    "ActionResult": {
+        "_Name": "AppUpdate"
+    },
+    "OnFailure": "/Test_Camera/Rules/Application/AppUpdateFailure.js",
+    "OnSuccess": "/Test_Camera/Rules/Application/AppUpdateSuccess.js"
+}

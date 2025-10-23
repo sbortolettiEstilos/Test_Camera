@@ -1,0 +1,2 @@
+Pass:
+Generated bundle file /home/user/projects/Test_Camera/.build/Test_Camera/.build/uploadBundle.zip

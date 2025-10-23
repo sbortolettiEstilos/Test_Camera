@@ -1,0 +1,10 @@
+{
+    "_Type": "Action.Type.OfflineOData.Close",
+    "Service": "/Test_Camera/Services/TestCamera.service",
+    "Force": true,
+    "ActionResult": {
+        "_Name": "close"
+    },
+    "OnSuccess": "/Test_Camera/Actions/TestCamera/Service/CloseOfflineSuccessMessage.action",
+    "OnFailure": "/Test_Camera/Actions/TestCamera/Service/CloseOfflineFailureMessage.action"
+}

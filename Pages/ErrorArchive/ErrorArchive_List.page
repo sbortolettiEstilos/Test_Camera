@@ -1,0 +1,55 @@
+{
+	"Controls": [
+		{
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable0",
+			"Sections": [
+				{
+					"_Type": "Section.Type.ObjectTable",
+					"Target": {
+						"Service": "/Test_Camera/Services/TestCamera.service",
+						"EntitySet": "ErrorArchive"
+					},
+					"_Name": "SectionObjectTable0",
+					"Visible": true,
+					"EmptySection": {
+						"FooterVisible": false,
+						"Caption": "No record found!"
+					},
+					"ObjectCell": {
+						"ContextMenu": {
+							"Items": [],
+							"PerformFirstActionWithFullSwipe": true,
+							"_Type": "ObjectCell.Type.ContextMenu"
+						},
+						"AvatarStack": {
+							"ImageIsCircular": false
+						},
+						"PreserveIconStackSpacing": false,
+						"AccessoryType": "None",
+						"OnPress": "/Test_Camera/Actions/ErrorArchive/NavToErrorArchive_Detail.action",
+						"Selected": false,
+						"_Type": "ObjectTable.Type.ObjectCell"
+					},
+					"DataPaging": {
+						"ShowLoadingIndicator": false,
+						"PageSize": 50
+					},
+					"HighlightSelectedItem": false,
+					"Selection": {
+						"ExitOnLastDeselect": true,
+						"LongPressToEnable": "None",
+						"Mode": "None"
+					}
+				}
+			]
+		}
+	],
+	"_Type": "Page",
+	"_Name": "ErrorArchive_List",
+	"ActionBar": {
+		"Caption": "Error List",
+		"PrefersLargeCaption": true,
+		"_Type": "Control.Type.ActionBar"
+	}
+}

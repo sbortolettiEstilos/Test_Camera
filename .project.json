@@ -1,0 +1,54 @@
+{
+	"Credential": "cf",
+	"Template": {
+		"Id": "@ext-mdkvsc-npm-dev/generator-mdk",
+		"Name": "Base",
+		"Version": "0.0.1"
+	},
+	"CF": {
+		"Target": "https://api.cf.eu10-004.hana.ondemand.com",
+		"Organization": "a68a2eef-f38c-478a-94b0-597681e76c89",
+		"Space": "99462902-a328-482f-bd01-55a75175a56d",
+		"Deploy": {
+			"Description": "",
+			"WebClient": {
+				"Runtime": "",
+				"URL": ""
+			},
+			"Destination": [
+				{
+					"CF": "",
+					"MDK": "TestCamera",
+					"URL": ""
+				}
+			]
+		}
+	},
+	"MobileService": {
+		"Type": "standard",
+		"AdminAPI": "https://mobile-service-cockpit-api.cfapps.eu10.hana.ondemand.com/cockpit/v1/org/a68a2eef-f38c-478a-94b0-597681e76c89/space/99462902-a328-482f-bd01-55a75175a56d",
+		"AppId": "TestCamera",
+		"Destination": [
+			"TestCamera"
+		]
+	},
+	"Onboarding": {
+		"Schema": "sapmobilesvcs",
+		"TimeZone": "UTC",
+		"URL": "sapmobilesvcs://?AppId=TestCamera&ClientId=984433c7-8086-4d1c-8c08-bddf6e7688a2&ServerUrl=https://fantoni-53hvt3e3-dev-testcamera.cfapps.eu10-004.hana.ondemand.com&SapCloudPlatformEndpoint=https://fantoni-53hvt3e3-dev-testcamera.cfapps.eu10-004.hana.ondemand.com&AuthorizationEndpointUrl=https://fantoni-53hvt3e3-dev-testcamera.cfapps.eu10-004.hana.ondemand.com/oauth2/api/v1/authorize&RedirectUrl=https://fantoni-53hvt3e3-dev-testcamera.cfapps.eu10-004.hana.ondemand.com&TokenUrl=https://fantoni-53hvt3e3-dev-testcamera.cfapps.eu10-004.hana.ondemand.com/oauth2/api/v1/token&multiUser=false"
+	},
+	"LCAP": {
+		"FullName": "",
+		"Service": [],
+		"sourceTemplate": {
+			"id": "html5moduletemplates.basicSAPUI5ApplicationProjectModule",
+			"version": "1.40.12"
+		}
+	},
+	"Build": {
+		"SourceMap": true,
+		"TSTarget": "es6",
+		"WMF": true,
+		"Platform": "iOS & Android"
+	}
+}

@@ -1,0 +1,11 @@
+{
+    "Service": "/Test_Camera/Services/TestCamera.service",
+    "DefiningRequests": [],
+    "_Type": "Action.Type.ODataService.Initialize",
+    "ShowActivityIndicator": true,
+    "ActivityIndicatorText": "Downloading...",
+    "ActionResult": {
+        "_Name": "init"
+    },
+    "OnFailure": "/Test_Camera/Actions/TestCamera/Service/InitializeOfflineFailureMessage.action"
+}
